@@ -284,4 +284,3 @@ No hardcoded default passwords or pre-seeded live database accounts are committe
 ## 20. License
 
 This project is licensed under the **MIT License** — see [LICENSE](./LICENSE).
-"# KrikBuzz-live" 
